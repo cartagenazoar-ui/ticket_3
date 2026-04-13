@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discount Engine</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+
+    <h1>Discount Engine</h1>
+
+    <label for="purchaseAmount">Purchase Amount ($):</label>
+    <input type="number" id="purchaseAmount" placeholder="$0.00">
+
+    <label for="hasCoupon">
+        <input type="checkbox" id="hasCoupon">
+        Do you have a coupon?
+    </label>
+
+    <button type="button" onclick="calcular()">Calculate Discount</button>
+
+    <div id="resultCard" style="display: none;">
+        <p id="discountInfo"></p>
+        <p id="finalPrice"></p>
+    </div>
+
+    <script src="js/logic3.js"></script>
+
+</body>
+</html>
